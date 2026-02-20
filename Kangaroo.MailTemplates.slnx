@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Kangaroo.MailTemplates.TestsH/Kangaroo.MailTemplates.TestsH.csproj" />
+  <Project Path="Kangaroo.MailTemplates/Kangaroo.MailTemplatesHTML.csproj" />
+</Solution>
